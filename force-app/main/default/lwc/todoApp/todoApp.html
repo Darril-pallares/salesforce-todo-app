@@ -1,0 +1,30 @@
+<template>
+    <lightning-card title="To-Do App" icon-name="custom:custom14">
+        <!-- Input para nueva tarea -->
+        <div class="slds-m-around_medium">
+            <lightning-input 
+                label="Nueva tarea" 
+                value={newTask} 
+                onchange={handleInputChange}>
+            </lightning-input>
+
+            <lightning-button 
+                label="Agregar Tarea" 
+                title="Agregar Tarea" 
+                onclick={addTask} 
+                class="slds-m-top_small">
+            </lightning-button>
+        </div>
+
+        <!-- Lista de tareas -->
+        <template if:true={tasks}>
+            <div class="slds-m-around_medium">
+                <template for:each={tasks} for:item="task">
+                    <p key={task.Id} class="slds-p-vertical_x-small">
+                        • {task.Name}
+                    </p>
+                </template>
+            </div>
+        </template>
+    </lightning-card>
+</template>

@@ -1,0 +1,27 @@
+.slds-card {
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+li {
+    background: #f3f3f3;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+    transition: background 0.2s ease-in-out;
+}
+
+li:hover {
+    background: #e0e0e0;
+    cursor: pointer;
+}
+
+p {
+    font-style: italic;
+    color: #888;
+}
